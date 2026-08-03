@@ -11,7 +11,9 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://api-fletes-unidades.azurewebsites.net/api"
+        "EXPO_PUBLIC_API_URL": "https://api-fletes-unidades.azurewebsites.net/api",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyCgS1PzffbrjEa129H32BG-Ex2EFauqr1c",
+        "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyCgS1PzffbrjEa129H32BG-Ex2EFauqr1c"
       }
     },
     "preview": {
@@ -20,13 +22,17 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://api-fletes-unidades.azurewebsites.net/api"
+        "EXPO_PUBLIC_API_URL": "https://api-fletes-unidades.azurewebsites.net/api",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyCgS1PzffbrjEa129H32BG-Ex2EFauqr1c",
+        "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyCgS1PzffbrjEa129H32BG-Ex2EFauqr1c"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://api-fletes-unidades.azurewebsites.net/api"
+        "EXPO_PUBLIC_API_URL": "https://api-fletes-unidades.azurewebsites.net/api",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyCgS1PzffbrjEa129H32BG-Ex2EFauqr1c",
+        "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyCgS1PzffbrjEa129H32BG-Ex2EFauqr1c"
       }
     }
   },
