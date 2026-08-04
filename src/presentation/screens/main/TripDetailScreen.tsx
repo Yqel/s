@@ -70,8 +70,7 @@ const EvidenceStatusConfig = {
 
 const ActionsByState: Partial<Record<ViajeFleteEstado, TripAction[]>> = {
   ASIGNADO: [
-    { eventType: 'LLEGADA_ORIGEN', label: 'Llegada origen', confirmLabel: 'marcar llegada al origen', icon: 'map-marker-check', color: Colors.primary },
-    { eventType: 'INICIO_RUTA', label: 'Iniciar ruta', confirmLabel: 'iniciar ruta', icon: 'truck-fast', color: Colors.success }
+    { eventType: 'LLEGADA_ORIGEN', label: 'Llegada origen', confirmLabel: 'marcar llegada al origen', icon: 'map-marker-check', color: Colors.primary }
   ],
   EN_ORIGEN: [
     { eventType: 'EN_RAMPA_ORIGEN', label: 'En rampa', confirmLabel: 'marcar entrada a rampa origen', icon: 'warehouse', color: Colors.primary },

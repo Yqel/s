@@ -84,17 +84,13 @@ export function ProfileScreen() {
 
   const menuItems: MenuItemProps[] = [
     { icon: 'pencil-outline', label: 'Editar Información', iconBgColor: Colors.infoLight, onPress: () => navigation.navigate('ProfileEdit') },
-    { icon: 'clipboard-text-outline', label: 'Mis Documentos', iconBgColor: Colors.warningLight, onPress: () => undefined },
-    { icon: 'truck-outline', label: 'Mi Vehículo Asignado', iconBgColor: Colors.successLight, onPress: () => undefined },
-    { icon: 'bell-outline', label: 'Configurar Alertas', iconBgColor: '#E0E7FF', onPress: () => undefined },
     { icon: 'shield-lock-outline', label: 'Seguridad y Contraseña', iconBgColor: '#F3E8FF', onPress: () => navigation.navigate('Security') },
     {
       icon: 'theme-light-dark',
       label: isDark ? 'Modo Claro' : 'Modo Oscuro',
       iconBgColor: colors.inputBg,
       onPress: toggleTheme
-    },
-    { icon: 'help-circle-outline', label: 'Centro de Ayuda', iconBgColor: '#ECFDF5', onPress: () => undefined }
+    }
   ];
 
   return (

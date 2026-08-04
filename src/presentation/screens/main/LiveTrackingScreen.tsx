@@ -24,6 +24,8 @@ const ROUTE_STARTED_STATES: ViajeFleteEstado[] = [
   'CERRADO'
 ];
 
+const ROUTE_START_ALLOWED_STATES: ViajeFleteEstado[] = ['CARTA_PORTE_GENERABLE', 'DOCUMENTADO'];
+
 function getRawTripEstado(raw: unknown): ViajeFleteEstado | null {
   const estado = (raw as Partial<ViajeFlete> | null)?.estado;
   return estado || null;
@@ -43,6 +45,10 @@ export function LiveTrackingScreen() {
     const estado = getRawTripEstado(trip.raw);
     return estado ? ROUTE_STARTED_STATES.includes(estado) : trip.status === 'active';
   });
+  const canStartRoute = useMemo(() => {
+    const estado = getRawTripEstado(trip.raw);
+    return estado ? ROUTE_START_ALLOWED_STATES.includes(estado) : false;
+  }, [trip.raw]);
 
   const loadTrackingData = useCallback(async (forceSync = false) => {
     setLoadingMonitoring(true);
@@ -206,7 +212,7 @@ export function LiveTrackingScreen() {
               <Icon name="refresh" size={wp('5%')} color={Colors.primary} />
             )}
           </TouchableOpacity>
-          {!routeStarted && (
+          {!routeStarted && canStartRoute && (
             <TouchableOpacity style={styles.startButton} onPress={handleStartTrip} disabled={startingTrip}>
               {startingTrip ? <ActivityIndicator size="small" color={Colors.white} /> : <Icon name="play" size={wp('5%')} color={Colors.white} />}
               <Text style={styles.startButtonText}>Iniciar viaje</Text>
